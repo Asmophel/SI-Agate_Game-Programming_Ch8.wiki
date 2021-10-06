@@ -9,6 +9,7 @@
 | --- | --- | --- | --- |
 | 06-10-2021 | 1.0 | Fandi Wahyu R | _Initial Document_ |
 | 06-10-2021 | 2.0 | Fandi Wahyu R | _add Introduction and Technical Overview_ |
+| 06-10-2021 | 2.0 | Fandi Wahyu R | _add Technical structure number, Reusable Codes, and Other Notes_ |
 
 # Table of Content
 Dapat dilihat pada _sidebar_ yang ada di samping halaman ini.
@@ -27,7 +28,11 @@ Fitur-fitur yang diimplementasikan pada _Incremental game_ ini adalah sebagai be
 - Mendapatkan _Gold_ secara pasif
 - Achievement apabila player mencapai _milestone_ tertentu
 - Menampilkan detail resource yang dimiliki dan _autocollect_ _gold_ yang didapat
-- Upgrade Resources dengan membayar sejumlah _Gold_ tertentu
+- Upgrade level Resources dengan membayar sejumlah _Gold_ tertentu
+- Unlock Resources baru
+- Save/Load user progreess pada local
+- Save/Load user progreess pada cloud
+- Melakukan _Fire Analytics_
 
 # 2. Technical Overview
 Pada bab ini akan membahas kebutuhan _technical_ yang digunakan dalam pengembangan gim ini.
@@ -44,7 +49,7 @@ Pada bab ini akan membahas kebutuhan _technical_ yang digunakan dalam pengembang
 | Programmer | Android SDK | API level 29 |
 
 ## _2.3 Engines & Middleware_
-Gim ini dibuat menggunakan Unity _game engine_ dengan _workspace_ 2D. Adapun penggunaan UI dan gameObject yang ada berasal dari Unity untuk mempermudah pengerjaan.
+_Game Engine- yang digunakan dalam pembuatan _game_ ini adalah _Unity_ dengan _Workspace 2D_
 
 ## _2.4 File Format_
 | Type | Format | Description |
@@ -63,18 +68,59 @@ Gim ini dibuat menggunakan Unity _game engine_ dengan _workspace_ 2D. Adapun pen
 # 3. Technical Feature
 Pada bab ini akan membahas fitur-fitur apa saja yang digunakan pada gim ini.
 
-## _3.1 Mendapatkan _gold_ atau koin dengan menggunakan _right click mouse_ atau _finger touch_ _
-Pemain dapat mengumpulkan _gold_ dengan cara melakukan _tap tap_ pada layar perangkat, jumlah koin yang didapat berdasarkan _unlocked resource_ maupun _upgraded resource_
+## Mendapatkan _Gold_ dengan _tap atau _click_ pada objek
 
-### 3.1.1 
-### 3.1.2
-### 3.1.3
+### 3.1.1 Solution 1
+### 3.1.2 Selected Implementation
 
 
-## 3.2
-## 3.3
-## 3.4
-## 3.5
+## 3.2 Mendapatkan _Gold_ secara pasif
+
+### 3.2.1 Solution 1
+### 3.2.2 Selected Implementation
+
+
+## 3.3 Achievement apabila player mencapai _milestone_ tertentu
+
+### 3.3.1 Solution 1
+### 3.3.2 Selected Implementation
+
+
+## 3.4 Menampilkan detail resource yang dimiliki dan _autocollect_ _gold_ yang didapat
+
+### 3.4.1 Solution 1
+### 3.4.2 Selected Implementation
+
+
+## 3.5 Upgrade level Resources dengan membayar sejumlah _Gold_ tertentu
+
+### 3.5.1 Solution 1
+### 3.5.2 Selected Implementation
+
+ 
+## 3.6 Unlock Resources baru
+
+### 3.6.1 Solution 1
+### 3.6.2 Selected Implementation
+
+
+## 3.7 Save/Load user progress pada local
+
+### 3.7.1 Solution 1
+### 3.7.2 Selected Implementation
+
+
+## 3.8 Save/Load user progress pada cloud
+
+### 3.8.1 Solution 1
+### 3.8.2 Selected Implementation
+
+
+## 3.9 Melakukan _Fire Analytics_
+
+### 3.9.1 Solution 1
+### 3.9.2 Selected Implementation
+
 
 # 4. Technical Design
 Pada bab ini akan membahas desain-desain yang digunakan pada pengembangan gim ini.
@@ -84,5 +130,10 @@ Pada bab ini akan membahas desain-desain yang digunakan pada pengembangan gim in
 ## _4.2 Activity Diagram_
 
 # 5. Administrative Data
+
+
 # 6. Reusable Codes
+Tidak ada _Reusable Codes_ yang digunakan dalam pengembangan _game_ ini
+
 # 7. Other Notes
+Pengembangan _Incremental Game_ ini dilakukan dengan game engine Unity pada Sistem Operasi Windows 10, namun _final produk_ dari game ini adalah pada platform android
