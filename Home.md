@@ -10,7 +10,8 @@
 | 06-10-2021 | 1.0 | Fandi Wahyu R | _Initial Document_ |
 | 06-10-2021 | 2.0 | Fandi Wahyu R | _add Introduction and Technical Overview_ |
 | 06-10-2021 | 3.0 | Fandi Wahyu R | _add Technical structure number, Reusable Codes, and Other Notes_ |
-| 06-10-2021 | 3.0 | Fandi Wahyu R | _add Technical Feature_ |
+| 06-10-2021 | 4.0 | Fandi Wahyu R | _add Technical Feature_ |
+| 06-10-2021 | 5.0 | Fandi Wahyu R | _add Diagram_ |
 
 # Table of Content
 Dapat dilihat pada _sidebar_ yang ada di samping halaman ini.
@@ -154,11 +155,22 @@ Solution 1 dipilih karena simple dan sudah disediakan oleh `Firebase`
 Pada bab ini akan membahas desain-desain yang digunakan pada pengembangan gim ini.
 
 ## _4.1 Class Diagram_
+![Class Diagram](https://drive.google.com/uc?export=view&id=1SfG7y5g8uK_Mep21IN_kUtmNYfvWkbU1)
 
 ## _4.2 Activity Diagram_
+![Activity Diagram](https://drive.google.com/uc?export=view&id=1er88mkQJNk6YVhaNDsO8HNypzbMSQp75)
 
 # 5. Administrative Data
-
+| Item(s) | Description |
+| --- | --- |
+| Email | f*******@gmail.com |
+| Password | **************** |
+| Project Name | Incremental Game |
+| Project ID | dilo---incremental-game-5f741 |
+| Project Number | 876025827169 |
+| Default GCP Resource Location |  nam5 (us-central) |
+| App ID | 1:876025827169:android:215fbc50eb044c9be6ff20 |
+| Package Name | com.dilo.incrementalgame |
 
 # 6. Reusable Codes
 Tidak ada _Reusable Codes_ yang digunakan dalam pengembangan _game_ ini
